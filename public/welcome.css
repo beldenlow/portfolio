@@ -1,0 +1,21 @@
+#welcome{position:fixed;inset:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;border:0;border-radius:0;background:#000;color:#fff;overflow:hidden;cursor:default;}
+#welcome::backdrop{background:transparent}
+#welcome .wordmark{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%);width:min(74vw,600px,155svh);font-size:80px}
+#welcome .wordmark img{display:block;width:100%;height:auto;animation:resolve .8s both}
+#welcome .wordmark:before,#welcome .wordmark:after{content:'';position:absolute;inset:0;z-index:1;background:#902cff;mask:url(signature.png) center/contain no-repeat;opacity:0;animation:split .43s .78s steps(1)}
+#welcome .wordmark:after{animation-delay:.86s;animation-direction:reverse;background:#bd82ff}
+#welcome button{position:absolute;left:50%;top:calc(45% + min(9vw,73px,19svh) + clamp(44px,9svh,76px));transform:translate(-50%,-50%);display:flex;align-items:center;gap:22px;border:0;color:inherit;background:none;font:12px monospace;text-transform:uppercase;letter-spacing:.32em;min-height:52px;animation:appear .6s 1s backwards}
+#welcome button:before,#welcome button:after{content:'';height:1px;width:clamp(42px,7vw,110px);background:linear-gradient(90deg,transparent,#999);transition:width .3s}
+#welcome button:after{transform:rotate(180deg)}
+#welcome button:hover{color:#cfafff}
+#welcome button:hover:before,#welcome button:hover:after{width:10vw}
+#welcome button:focus:not(:focus-visible){outline:none}
+#welcome button:focus-visible{outline:2px solid #7545ba}
+#welcome.leaving{background:transparent}#welcome.leaving :is(button,.wordmark){visibility:hidden}
+#welcome #particles{display:block;background:none;animation:none;z-index:0;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;stroke:none;fill:none}
+
+@keyframes resolve{from{opacity:0;filter:blur(16px);transform:translateX(.12em)}to{opacity:1;filter:blur(0)}}
+@keyframes split{15%,60%{opacity:.85;clip-path:polygon(0 19%,100% 19%,100% 25%,0 25%,0 58%,100% 58%,100% 68%,0 68%);transform:translateX(.09em)}35%,85%{opacity:.7;clip-path:inset(40% 0 46%);transform:translateX(-.13em)}}
+@keyframes appear{from{opacity:0}}
+@media(max-width:600px){#welcome .wordmark{font-size:8.8vw}#welcome button{font-size:11px}}
+@media(prefers-reduced-motion:reduce){#welcome,#welcome * ,#welcome .wordmark:before,#welcome .wordmark:after{animation:none!important;transition:none!important}}
