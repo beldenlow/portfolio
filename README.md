@@ -2,8 +2,6 @@
 
 [Live portfolio](https://beldenlow.web.app/) · [LinkedIn](https://www.linkedin.com/in/beldenlow/)
 
-Technical mind. Creative perspective.
-
 My portfolio brings together desktop engineering, IT support, graphic design and video editing. It includes a data migration covering more than 2,000 users and eight collections of creative work.
 
 ![Portfolio homepage](public/share.jpg)
