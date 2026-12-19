@@ -161,14 +161,14 @@ const sparks = portrait.querySelectorAll('path');
 new ResizeObserver(() => {
   const length = rim.getTotalLength();
   if (!length) return;
-  const count = Math.ceil(length / 4);
+  const count = Math.ceil(length / 2);
   sparks.forEach((arc, layer) => {
     let path = '';
     for (let i = 0; i < count; i++) {
       const s = i * length / count;
       const p = rim.getPointAtLength(s);
       const q = rim.getPointAtLength(s + 1);
-      const offset = (Math.random() - .5) * (layer ? 7 : 4);
+      const offset = (Math.random() - .5) * (layer ? 5 + 10 * Math.random() ** 6 : 2.3);
       path += (i ? 'L' : 'M') + (p.x + offset * (q.y - p.y)).toFixed(1) +
         ' ' + (p.y - offset * (q.x - p.x)).toFixed(1);
     }

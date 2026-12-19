@@ -179,11 +179,12 @@ a[href],button:enabled{cursor:pointer}
 button:disabled{cursor:wait}
 video{cursor:auto}
 
-#about .portrait{position:relative;border:0;box-shadow:0 0 24px #772bdf38}
+
+#about .portrait{position:relative;border:0;border-radius:8px;box-shadow:0 0 7px 2px #a25aff,0 0 22px 3px #762bff88}
 .portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:inherit;border-radius:inherit}
-.portrait svg{position:absolute;inset:-5px;width:calc(100% + 10px);height:calc(100% + 10px);overflow:visible;pointer-events:none;stroke:#9454f9;stroke-width:1.3}
-.portrait rect{opacity:.82}
-.portrait path{stroke:#f4dcff;stroke-width:1.8;stroke-dasharray:95 905;filter:drop-shadow(0 0 2px #c47aff) drop-shadow(0 0 5px #962aff);animation:orbit 5s linear infinite}
-.portrait path:last-child{stroke:#b579ff;stroke-width:1.25;stroke-dasharray:160 840;animation-delay:-2.5s}
+.portrait svg{position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);overflow:visible;pointer-events:none;fill:none;stroke:#ba91ff;stroke-width:1.6;filter:drop-shadow(0 0 2px #ac5aff) drop-shadow(0 0 5px #852bff)}
+.portrait path{stroke:#f7dcff;stroke-width:2;stroke-dasharray:130 68 36 60 145 100 24 56 184 197;animation:orbit 4.6s linear infinite;filter:blur(.55px)}
+.portrait path:last-child{stroke:#dcafff;stroke-width:1.2;stroke-dasharray:18 5 37 8 3 5 16 8;animation:orbit 2.8s linear infinite reverse,shimmer 1.4s ease-in-out infinite alternate;filter:blur(.7px)}
+@keyframes shimmer{from{opacity:.42}to{opacity:1}}
 @keyframes orbit{to{stroke-dashoffset:-1000}}
 @media(prefers-reduced-motion:reduce){.portrait path{display:none;animation:none}}
