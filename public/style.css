@@ -188,3 +188,6 @@ video{cursor:auto}
 @keyframes shimmer{from{opacity:.42}to{opacity:1}}
 @keyframes orbit{to{stroke-dashoffset:-1000}}
 @media(prefers-reduced-motion:reduce){.portrait path{display:none;animation:none}}
+
+.footer-logo{display:block;width:120px;height:46px;overflow:hidden}
+.footer-logo img{display:block;width:160px;max-width:none;height:160px;transform:translate(-20px,-51px)}
